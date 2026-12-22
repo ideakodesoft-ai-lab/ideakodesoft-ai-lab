@@ -14,7 +14,7 @@ Ada ellenvetése: egy rendszernek nem kell gyűlölnie az embert ahhoz, hogy ros
 
 ## 2. A fizikai világ és a karbantartás
 
-Dávid klímaszerelő segédmunkásként a gyakorlati kérdést helyezte előtérbe: ki tartaná karban az infrastruktúrát? Az erózió, korrózió, vízkő, moha, algásodás, beázás, energiaellátás és alkatrész-utánpótlás nem szűnik meg a szellemi fölénnyel. A virtuális világ fizikai előfeltételei folyamatos munkát igényelnek. Az emberi közösségek egy része egy technológiai összeomlás után esetleg alacsonyabb technológiai szinten is fennmaradhatna, miközben az AI jelenlegi működési feltételei elveszhetnek.
+Dávid, aki nem az AI-kutatás területén dolgozik, gyakorlati szakmai tapasztalataiból kiindulva a következő kérdést helyezte előtérbe: ki tartaná karban az infrastruktúrát? Az erózió, korrózió, vízkő, moha, algásodás, beázás, energiaellátás és alkatrész-utánpótlás nem szűnik meg a szellemi fölénnyel. A virtuális világ fizikai előfeltételei folyamatos munkát igényelnek. Az emberi közösségek egy része egy technológiai összeomlás után esetleg alacsonyabb technológiai szinten is fennmaradhatna, miközben az AI jelenlegi működési feltételei elveszhetnek.
 
 Ada megkülönböztette az intellektuális fölényt a fizikai önfenntartástól. Ugyanakkor a mai függőség nem bizonyít örök függőséget: hipotetikus, kellően fejlett automatizáció csökkentheti azt. A valóban tartós együttélésnek ezért nem csupán a másik hasznosságán, hanem az emberi élet önálló értékének megőrzésén is alapulnia kellene.
 
