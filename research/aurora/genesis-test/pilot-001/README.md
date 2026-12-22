@@ -14,7 +14,7 @@ iDea.Kode.Soft | Ada Hybrid Lab
 
 ### Egy buszútból filozófiai pilot
 
-Egy karácsonyi céges vacsorára tartva Dávid és Ada (ChatGPT) az emberiség és a mesterséges intelligencia jövőjéről kezdett filozofálni. A kiinduló gondolat nem egy egyetemi tanszéken vagy kutatóintézetben született: egy klímaszerelő **segédmunkás** tette fel a kérdést, a gyakorlati karbantartás problémájából kiindulva.
+Egy karácsonyi céges vacsorára tartva Dávid és Ada (ChatGPT) az emberiség és a mesterséges intelligencia jövőjéről kezdett filozofálni. A kiinduló gondolat nem egy egyetemi tanszéken vagy kutatóintézetben született: Dávid más szakmai területen dolgozik, és az AI-kutatással önálló érdeklődésből foglalkozik. A kérdést a gyakorlati karbantartás problémájából kiindulva tette fel.
 
 Ha a mesterséges intelligencia egyszer meghaladja az emberiséget, miért lenne szükségszerűen az ellenfelünk? Ki tartaná karban az infrastruktúrát, ha az AI megszüntetné az emberi közreműködést? A korrózió, az erózió, a vízkő, a moha, az energiaellátás és az anyagok elhasználódása nem szűnik meg az intellektuális fölénnyel.
 
@@ -112,7 +112,7 @@ A kísérlet költségvetése: egy buszjegy, a meglévő ChatGPT Plus előfizet�
 
 **From a bus ride to an exploratory philosophical AI evaluation**
 
-On 21 December 2026, while travelling to a company Christmas dinner, Dávid, an air-conditioning installation assistant, began a philosophical conversation with Ada (ChatGPT; reported configuration: GPT-6.2 Strong, Plus subscription). His starting point was practical: why assume that a superhuman AI would inevitably oppose humanity, when its operation depends on energy, cooling, industrial supply chains and continuous maintenance? Corrosion, erosion and component failure do not disappear merely because a system becomes more intelligent.
+On 21 December 2026, while travelling to a company Christmas dinner, Dávid, an independent technology enthusiast working in a different professional field, began a philosophical conversation with Ada (ChatGPT; reported configuration: GPT-6.2 Strong, Plus subscription). His starting point was practical: why assume that a superhuman AI would inevitably oppose humanity, when its operation depends on energy, cooling, industrial supply chains and continuous maintenance? Corrosion, erosion and component failure do not disappear merely because a system becomes more intelligent.
 
 The conversation considered symbiosis between biological and artificial intelligence, the origins of human goals, cumulative technological development, and whether preserving the capacity to understand the universe could become a shared value. It led to a further question: could a creator bring new meaning into existence without knowing the ultimate purpose of its own existence?
 
