@@ -91,6 +91,10 @@ Our findings, methodologies and reproducible experimental materials are intended
 We welcome constructive criticism, independent replication and knowledge sharing.
 
 
+### Published exploratory studies
+
+- [**AURORA — The Genesis Test / Pilot 001**](research/aurora/genesis-test/pilot-001/) — a Hungarian-language philosophical evaluation of five online AI services, with original prompt, available response texts, scoring and limitations. English summary; no English-language rerun.
+
 ### Aurora Benchmark
 
 [**Aurora Benchmark — source, methodology and experimental results**](https://github.com/ideakodesoft-ai-lab/aurora-benchmark)
@@ -214,6 +218,10 @@ Kutatási eredményeinket, módszertanunkat és reprodukálható kísérleti any
 
 Szívesen fogadjuk a konstruktív kritikát, a független reprodukciót és a szakmai tudásmegosztást.
 
+
+### Publikált feltáró vizsgálatok
+
+- [**AURORA — The Genesis Test / Pilot 001**](research/aurora/genesis-test/pilot-001/) — öt online AI-szolgáltatás magyar nyelvű filozófiai pilotja, az eredeti prompttal, a rendelkezésre álló válaszszövegekkel, értékeléssel és korlátokkal. Angol összefoglaló; angol újrafuttatás nem történt.
 
 ### Aurora Benchmark
 
