@@ -14,7 +14,7 @@ A lokális és felhőalapú AI-modelleket, az ember–AI együttműködést és 
 
 | Téma | Mit találunk benne? | Állapot |
 | --- | --- | --- |
-| [Aurora — Genesis Test / Pilot 001](research/aurora/genesis-test/pilot-001/) | Ember–AI szimbiózis, a célok eredete; eredeti kérdés, öt online AI-válasz, kvalitatív értékelés és korlátok. | Nyilvános, feltáró pilot |
+| [Aurora — Genesis Test / Pilot 001](https://github.com/ideakodesoft-ai-lab/aurora-genesis-test) | Ember–AI szimbiózis, a célok eredete; eredeti kérdés, öt online AI-válasz, kvalitatív értékelés és korlátok. | Nyilvános, feltáró pilot |
 | [Aurora Benchmark](https://github.com/ideakodesoft-ai-lab/aurora-benchmark) | Technikai kvalifikáció, mérnöki feladatok, kontextus és önkorrekció, erőforrás-mérés. | Privát, fejlesztés alatt |
 
 A Genesis Pilot 001 magyarul készült; az angol összefoglaló nem újrafuttatás. Nem általános modellrangsor. A pilot külön kutatási ág, nem a pontozott mérnöki benchmark része.
@@ -33,7 +33,7 @@ We investigate local and cloud AI models, human–AI collaboration, and reliable
 
 | Project | Contents | Status |
 | --- | --- | --- |
-| [Aurora — Genesis Test / Pilot 001](research/aurora/genesis-test/pilot-001/) | Human–AI symbiosis and origins of goals; original question, five online AI responses, qualitative evaluation and limitations. | Public exploratory pilot |
+| [Aurora — Genesis Test / Pilot 001](https://github.com/ideakodesoft-ai-lab/aurora-genesis-test) | Human–AI symbiosis and origins of goals; original question, five online AI responses, qualitative evaluation and limitations. | Public exploratory pilot |
 | [Aurora Benchmark](https://github.com/ideakodesoft-ai-lab/aurora-benchmark) | Technical qualification, engineering tasks, context, self-correction and resource measurement. | Private staging; under development |
 
 Genesis Pilot 001 was conducted in Hungarian; the English summary is not a rerun. It is not a general model ranking and is separate from the scored engineering benchmark.
